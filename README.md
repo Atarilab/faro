@@ -126,10 +126,14 @@ If you use FARO in your research, please cite:
 
 ```bibtex
 @article{ciebielski2026faro,
-  title={FARO: Feasibility-Aware Robot Motion Optimization},
+  title={{FARO}: Feasibility-Aware Robot Motion Optimization},
   author={Ciebielski, Michal and Omar, Shafeef and Johnson, Aaron and Khadiv, Majid},
-  journal={arXiv preprint arXiv:2607.18362},
-  year={2026}
+  journal={IEEE Robotics and Automation Letters},
+  year={2026},
+  publisher={IEEE},
+  note={Accepted for publication},
+  eprint={2607.18362},
+  archivePrefix={arXiv}
 }
 ```
 
